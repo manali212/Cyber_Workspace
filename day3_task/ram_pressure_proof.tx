@@ -1,0 +1,34 @@
+
+DAY 3 - RAM PRESSURE PROOF
+
+Computer Name: LAPTOP-UFQ6G5K7
+Date: 27-11-2026
+
+1. IDLE RAM READING
+Time: 15:34
+Available Memory: 1339-1340 MB
+Pages/sec (Maximum): 92.44
+
+2. RAM PRESSURE READING
+Time: 15:36
+Available Memory: 1282-1300 MB
+Pages/sec (Maximum): 120.01
+
+3. OBSERVATION
+
+Idle Condition:
+The computer had approximately 1339 MB
+of available memory.
+
+RAM Pressure Condition:
+Available memory decreased to approximately
+1282 MB during the second test.
+
+System Performance:
+Pages/sec fluctuated during the test.
+
+CONCLUSION:
+RAM performance was monitored using
+Windows PowerShell Get-Counter command.
+Available memory decreased during the
+second test.
