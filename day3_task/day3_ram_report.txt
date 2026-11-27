@@ -1,0 +1,33 @@
+DAY 3 - RAM HARDWARE REPORT
+Business: (SHREEJI SUPERMART)
+Billing PC RAM Inventory
+Date: 27-11-2026
+
+Slot: Controller0-ChannelA
+Capacity: 2 GB
+DDR Generation: LPDDR5
+Rated Speed: 6400 MT/s
+Configured Speed: 6400 MT/s
+-----------------------------
+Slot: Controller0-ChannelB
+Capacity: 2 GB
+DDR Generation: LPDDR5
+Rated Speed: 6400 MT/s
+Configured Speed: 6400 MT/s
+-----------------------------
+Slot: Controller0-ChannelC
+Capacity: 2 GB
+DDR Generation: LPDDR5
+Rated Speed: 6400 MT/s
+Configured Speed: 6400 MT/s
+-----------------------------
+Slot: Controller0-ChannelD
+Capacity: 2 GB
+DDR Generation: LPDDR5
+Rated Speed: 6400 MT/s
+Configured Speed: 6400 MT/s
+-----------------------------
+Total Installed RAM: 8 GB
+Slots Used: 4
+Total Slots: 4
+Slots Used / Total: 4 / 4
