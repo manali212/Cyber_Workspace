@@ -1,0 +1,9 @@
+Storage Speed Test Report
+-------------------------
+Date: 27-11-2026    14:56:01
+Drive Model: Micron MTFDKCD512QGN-1BN1AABLA
+Drive Type: SSD
+Interface: NVMe
+Test File Size: 1 GB
+Time Taken: 0.822179 Seconds
+Copy Speed: 1245.47 MB/s
