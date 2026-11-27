@@ -1,0 +1,13 @@
+SURAT STUDIO
+GPU HARDWARE REPORT
+========================================
+Workstation: LAPTOP-UFQ6G5K7
+Date: 11/27/2026 15:54:16
+
+GPU #1
+Name: Intel(R) UHD Graphics
+Driver Version: 32.0.101.7076
+Driver Date: 09/24/2025 05:30:00
+Screen Resolution: 1920 x 1080
+Refresh Rate: 60 Hz
+Video Memory: 2048 MB
