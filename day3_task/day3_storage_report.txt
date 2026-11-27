@@ -1,0 +1,7 @@
+PC STORAGE HARDWARE REPORT
+========================================
+Model: Micron MTFDKCD512QGN-1BN1AABLA
+Capacity: 512 GB
+Drive Type: SSD
+Interface: NVMe
+Health Status: Healthy
