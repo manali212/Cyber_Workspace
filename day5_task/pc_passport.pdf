@@ -1,0 +1,57 @@
+PC HARDWARE PASSPORT
+
+
+Fictional College Lab Block: Digital Technology Lab
+Computer Brand: Lenovo
+Model: IdeaPad Slim 3 15IRU8
+System Model: 82X7
+BIOS Version: LTCN43WW
+
+1. Motherboard
+- Manufacturer: LENOVO
+- Product: LNVNB161216
+- Version: SDK0T76486 WIN
+- Status: OK
+
+2. CPU
+- Processor: 13th Gen Intel Core i3-1315U
+- Manufacturer: GenuineIntel
+- Cores: 6
+- Logical Processors: 8
+- Current Speed: 1200 MHz
+- L2 Cache: 4608 KB
+- L3 Cache: 10240 KB
+
+3. RAM
+- Manufacturer: Samsung
+- Total Installed RAM: 8 GB (4 × 2 GB reported)
+- Configured Speed: 4800 MHz
+- Reported Speed: 6400 MHz
+- Part Number: K3KL8L80CM-MGCT
+- Memory Locations: BANK 0, BANK 1, BANK 2, BANK 3
+
+4. Storage
+- Manufacturer: Micron
+- Model: MTFDKCD512QGN-1BN1AABLA
+- Type: NVMe SSD
+- Capacity: 512 GB
+- Health Status: Healthy
+- Firmware: 1002V8LN
+
+5. GPU
+- GPU Name: Intel UHD Graphics
+- Type: Integrated Graphics
+- Adapter Memory Reported: Approximately 2 GB
+- Driver Version: 32.0.101.7076
+- Driver Date: 24-09-2025
+- Resolution: 1920 × 1080
+- Refresh Rate: 60 Hz
+
+6. Cooling
+- Cooling Device: Cooling Device
+- Status: OK
+- Active Cooling: True
+- Cooling Type: Hardware-reported active cooling
+- Fan Speed: Not reported
+
+Boot Check: PC successfully booted after RAM reseat.
