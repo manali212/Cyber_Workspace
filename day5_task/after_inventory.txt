@@ -1,0 +1,27 @@
+                      after_inventory
+
+commands--->Get-CimInstance Win32_PhysicalMemory | Format-List Manufacturer,Capacity,Speed,PartNumber,DeviceLocator
+
+Manufacturer  : Samsung
+Capacity      : 2147483648
+Speed         : 6400
+PartNumber    : K3KL8L80CM-MGCT
+DeviceLocator : Controller0-ChannelA
+
+Manufacturer  : Samsung
+Capacity      : 2147483648
+Speed         : 6400
+PartNumber    : K3KL8L80CM-MGCT
+DeviceLocator : Controller0-ChannelB
+
+Manufacturer  : Samsung
+Capacity      : 2147483648
+Speed         : 6400
+PartNumber    : K3KL8L80CM-MGCT
+DeviceLocator : Controller0-ChannelC
+
+Manufacturer  : Samsung
+Capacity      : 2147483648
+Speed         : 6400
+PartNumber    : K3KL8L80CM-MGCT
+DeviceLocator : Controller0-ChannelD
