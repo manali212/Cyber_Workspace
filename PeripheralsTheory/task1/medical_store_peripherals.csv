@@ -1,0 +1,9 @@
+| No. | device_name | interface | type |
+| :--- | :--- | :--- | :--- |
+| 1 | Standard PS/2 Keyboard | Internal PS/2 | input |
+| 2 | HID-compliant mouse | Internal I2C | input |
+| 3 | HID-compliant touch pad | Internal I2C | input |
+| 4 | Integrated Monitor | Internal eDP | output |
+| 5 | SAMSUNG Mobile USB Composite Device | USB-A | input/output |
+| 6 | Microphone Array (Realtek(R) Audio) | Internal Audio | input |
+| 7 | Speakers (Realtek(R) Audio) | Internal Audio | output |
