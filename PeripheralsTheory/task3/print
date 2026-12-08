@@ -1,0 +1,22 @@
+
+Files Required for Submission
+
+1. test_page.pdf (The generated Windows Printer Test Page)
+2. printer_info.txt (The text file containing the PowerShell command output)
+
+
+Step 1: Verify test_page.pdf
+• How it was created: Generated via Settings > Bluetooth & devices > Printers & scanners > Microsoft Print to PDF > Printer properties > Print Test Page.
+• Check before uploading: Open the file to ensure it displays the standard Windows Printer Test Page and is named exactly test_page.pdf.
+
+powershell-->Get-Printer -Name "Microsoft Print to PDF" | Format-List Name,DriverName,PortName,PrinterStatus | Out-File "$HOME\Downloads\printer_info.txt"
+
+• Check before uploading: Open printer_info.txt and verify it contains these exact 4 lines:
+text
+Name          : Microsoft Print to PDF
+DriverName    : Microsoft Print To PDF
+PortName      : PORTPROMPT:
+PrinterStatus : Normal
+
+2. Upload test_page.pdf.
+3. Upload printer_info.txt.
