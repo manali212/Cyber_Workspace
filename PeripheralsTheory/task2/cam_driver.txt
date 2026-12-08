@@ -1,0 +1,3 @@
+FriendlyName : Integrated Camera
+Status       : OK
+InstanceId   : USB\VID_5986&PID_215F&MI_00\6&164A69C3&0&0000
