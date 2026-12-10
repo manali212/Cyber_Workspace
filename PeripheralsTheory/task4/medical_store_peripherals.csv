@@ -1,0 +1,7 @@
+device_name,interface,type
+HID Keyboard Device,Internal / PS/2,Input
+HID-compliant mouse,I2C / USB,Input
+Integrated Camera,USB,Input
+Integrated Monitor,Internal / eDP,Output
+Speakers (Realtek(R) Audio),High Definition Audio,Output
+Microphone Array (Realtek(R) Audio),High Definition Audio,Input
