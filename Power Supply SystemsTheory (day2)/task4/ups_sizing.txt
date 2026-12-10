@@ -1,0 +1,24 @@
+==================================================================
+     UPS SIZING REPORT - DR. PATEL'S DENTAL CLINIC (RECEPTION)
+                  Location: Satellite, Ahmedabad
+   Inspection Constraint: External Labels Only (No device opened)
+==================================================================
+
+[1] CONNECTED DEVICES & POWER LABELS
+------------------------------------------------------------------
+1. Laptop Charger (Lenovo PA-1650-74) : 20 V x 3.25 A = 65.0 W
+2. Reception Monitor (External Label) : 25.0 W
+3. Wi-Fi Router (Power Adapter Label) : 12 V x 1.0 A  = 12.0 W
+
+[2] UPS CAPACITY CALCULATION
+------------------------------------------------------------------
+- Total Load (Watts)                  : 65.0 W + 25.0 W + 12.0 W = 102.0 W
+- Base VA (Total Watts / 0.6)         : 102.0 / 0.6 = 170.00 VA
+- Headroom (+25%)                     : 170.00 x 0.25 = 42.50 VA
+- Total Required VA                   : 170.00 + 42.50 = 212.50 VA
+
+[3] FINAL UPS SELECTION
+------------------------------------------------------------------
+- Standard Sizes Available            : 600 VA, 850 VA, 1000 VA, 1500 VA
+- Recommended UPS Size                : 600 VA
+==================================================================
