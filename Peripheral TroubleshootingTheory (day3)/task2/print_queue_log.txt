@@ -1,0 +1,59 @@
+**********************
+Windows PowerShell transcript start
+Start time: 20261211152510
+Username: LENOVO-PC\LENOVO
+RunAs User: LENOVO-PC\LENOVO
+Configuration Name: 
+Machine: LENOVO-PC (Microsoft Windows NT 10.0.22631.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 8412
+PSVersion: 5.1.22621.6133
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22621.6133
+BuildVersion: 10.0.22621.6133
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\LENOVO\Desktop\print_queue_log.txt
+PS C:\Users\LENOVO\Desktop> Write-Host "`n===== SAI COACHING CLASSES ====="
+
+===== SAI COACHING CLASSES =====
+PS C:\Users\LENOVO\Desktop> Write-Host "Practical: Clear a Jammed Print Queue"
+Practical: Clear a Jammed Print Queue
+PS C:\Users\LENOVO\Desktop> Write-Host "Date: 12/11/2026 15:25:12"
+Date: 12/11/2026 15:25:12
+PS C:\Users\LENOVO\Desktop> Write-Host "================================"
+================================
+PS C:\Users\LENOVO\Desktop> Write-Host "`n[STEP 1] Confirm three print jobs waiting while 'Microsoft Print to PDF' is paused"
+
+[STEP 1] Confirm three print jobs waiting while 'Microsoft Print to PDF' is paused
+PS C:\Users\LENOVO\Desktop> Get-PrintJob -PrinterName "Microsoft Print to PDF"
+
+ID    ComputerName    PrinterName               DocumentName           SubmittedTime           JobStatus
+--    ------------    -----------               ------------           -------------           ---------
+1     LENOVO-PC       Microsoft Print to PDF    fee_receipt_002.txt    12/11/2026 3:24:15 PM   Paused
+2     LENOVO-PC       Microsoft Print to PDF    fee_receipt_003.txt    12/11/2026 3:24:32 PM   Paused
+3     LENOVO-PC       Microsoft Print to PDF    fee_receipt_004.txt    12/11/2026 3:24:48 PM   Paused
+
+PS C:\Users\LENOVO\Desktop> Write-Host "`n[STEP 2] Remove all three waiting print jobs"
+
+[STEP 2] Remove all three waiting print jobs
+PS C:\Users\LENOVO\Desktop> Remove-PrintJob -PrinterName "Microsoft Print to PDF" -ID 1
+PS C:\Users\LENOVO\Desktop> Remove-PrintJob -PrinterName "Microsoft Print to PDF" -ID 2
+PS C:\Users\LENOVO\Desktop> Remove-PrintJob -PrinterName "Microsoft Print to PDF" -ID 3
+PS C:\Users\LENOVO\Desktop> Write-Host "`n[STEP 3] Resume printing and confirm print queue ends empty"
+
+[STEP 3] Resume printing and confirm print queue ends empty
+PS C:\Users\LENOVO\Desktop> Get-PrintJob -PrinterName "Microsoft Print to PDF"
+PS C:\Users\LENOVO\Desktop> Write-Host "`n===== PRACTICAL COMPLETED ====="
+
+===== PRACTICAL COMPLETED =====
+PS C:\Users\LENOVO\Desktop> Write-Host "Log: C:\Users\LENOVO\Desktop\print_queue_log.txt"
+Log: C:\Users\LENOVO\Desktop\print_queue_log.txt
+PS C:\Users\LENOVO\Desktop> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261211152605
+**********************

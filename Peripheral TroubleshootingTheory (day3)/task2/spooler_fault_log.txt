@@ -1,0 +1,99 @@
+**********************
+Windows PowerShell transcript start
+Start time: 20261211152710
+Username: LENOVO-PC\LENOVO
+RunAs User: LENOVO-PC\LENOVO
+Configuration Name: 
+Machine: LENOVO-PC (Microsoft Windows NT 10.0.22631.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 9104
+PSVersion: 5.1.22621.6133
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22621.6133
+BuildVersion: 10.0.22621.6133
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\LENOVO\Desktop\spooler_fault_log.txt
+PS C:\Users\LENOVO\Desktop> Write-Host "`n===== SAI COACHING CLASSES ====="
+
+===== SAI COACHING CLASSES =====
+PS C:\Users\LENOVO\Desktop> Write-Host "Practical: Printer Not Printing Fault"
+Practical: Printer Not Printing Fault
+PS C:\Users\LENOVO\Desktop> Write-Host "Date: 12/11/2026 15:27:12"
+Date: 12/11/2026 15:27:12
+PS C:\Users\LENOVO\Desktop> Write-Host "================================"
+================================
+PS C:\Users\LENOVO\Desktop> Write-Host "`n[STEP 1] Check Spooler before fault"
+
+[STEP 1] Check Spooler before fault
+PS C:\Users\LENOVO\Desktop> Get-Service Spooler | Format-List Name, Status, StartType
+
+
+Name      : Spooler
+Status    : Running
+StartType : Automatic
+
+
+
+PS C:\Users\LENOVO\Desktop> Write-Host "`n[STEP 2] Stopping Print Spooler"
+
+[STEP 2] Stopping Print Spooler
+PS C:\Users\LENOVO\Desktop> Stop-Service Spooler
+PS C:\Users\LENOVO\Desktop> Get-Service Spooler | Format-List Name, Status
+
+
+Name   : Spooler
+Status : Stopped
+
+
+
+PS C:\Users\LENOVO\Desktop> Write-Host "`n[STEP 3] Attempt printing fee_receipt_001.txt during fault"
+
+[STEP 3] Attempt printing fee_receipt_001.txt during fault
+PS C:\Users\LENOVO\Desktop> try {
+    Get-Content "C:\Users\LENOVO\Desktop\fee_receipt_001.txt" -Raw |
+        Out-Printer -Name "Microsoft Print to PDF" -ErrorAction Stop
+}
+catch {
+    Write-Host "EXPECTED PRINT FAILURE:"
+    Write-Host $_.Exception.Message
+}
+EXPECTED PRINT FAILURE:
+The print spooler service is not running.
+PS C:\Users\LENOVO\Desktop> Write-Host "`n[STEP 4] Starting Print Spooler"
+
+[STEP 4] Starting Print Spooler
+PS C:\Users\LENOVO\Desktop> Start-Service Spooler
+PS C:\Users\LENOVO\Desktop> Write-Host "`n[STEP 5] Check Spooler after repair"
+
+[STEP 5] Check Spooler after repair
+PS C:\Users\LENOVO\Desktop> Get-Service Spooler | Format-List Name, Status, StartType
+
+
+Name      : Spooler
+Status    : Running
+StartType : Automatic
+
+
+
+PS C:\Users\LENOVO\Desktop> Write-Host "`n[STEP 6] Retry printing fee_receipt_001.txt after repair"
+
+[STEP 6] Retry printing fee_receipt_001.txt after repair
+PS C:\Users\LENOVO\Desktop> Get-Content "C:\Users\LENOVO\Desktop\fee_receipt_001.txt" -Raw | Out-Printer -Name "Microsoft Print to PDF"
+PS C:\Users\LENOVO\Desktop> Write-Host "Print command submitted successfully."
+Print command submitted successfully.
+PS C:\Users\LENOVO\Desktop> Write-Host "`n===== PRACTICAL COMPLETED ====="
+
+===== PRACTICAL COMPLETED =====
+PS C:\Users\LENOVO\Desktop> Write-Host "Receipt: C:\Users\LENOVO\Desktop\fee_receipt_001.txt"
+Receipt: C:\Users\LENOVO\Desktop\fee_receipt_001.txt
+PS C:\Users\LENOVO\Desktop> Write-Host "Log: C:\Users\LENOVO\Desktop\spooler_fault_log.txt"
+Log: C:\Users\LENOVO\Desktop\spooler_fault_log.txt
+PS C:\Users\LENOVO\Desktop> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261211152815
+**********************
