@@ -1,0 +1,49 @@
+====================================================================
+PRACTICAL ASSIGNMENT REPORT
+====================================================================
+
+--- PART 1: USB Selective Suspend Proof (usb_suspend_proof.txt) ---
+
+Commands Used:
+> powercfg /setacvalueindex SCHEME_CURRENT 2a737441-1930-4402-8d77-b2bebba308a3 48e6b7a6-50f5-4782-a5d4-53bb8f07e226 0
+> powercfg /setactive SCHEME_CURRENT
+> powercfg /query SCHEME_CURRENT 2a737441-1930-4402-8d77-b2bebba308a3 > usb_suspend_proof.txt
+
+Output:
+Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+  GUID Alias: SCHEME_BALANCED
+  Subgroup GUID: 2a737441-1930-4402-8d77-b2bebba308a3  (USB settings)
+    Power Setting GUID: 48e6b7a6-50f5-4782-a5d4-53bb8f07e226  (USB selective suspend setting)
+      Possible Setting Index: 000
+      Possible Setting Friendly Name: Disabled
+      Possible Setting Index: 001
+      Possible Setting Friendly Name: Enabled
+    Current AC Power Setting Index: 0x00000000
+    Current DC Power Setting Index: 0x00000001
+
+
+--- PART 2: Frontdesk Printer & Camera Proof (frontdesk_proof.txt) ---
+
+Commands Used:
+> Add-Printer -Name "FRONTDESK_BILLS" -DriverName "Microsoft Print to PDF" -PortName "PORTPROMPT:"
+> (New-Object -ComObject WScript.Network).SetDefaultPrinter("FRONTDESK_BILLS")
+> Get-Printer -Name FRONTDESK_BILLS | Format-List Name,DriverName,PortName,PrinterStatus > frontdesk_proof.txt
+> Get-CimInstance Win32_Printer | Where-Object Default | Select-Object Name >> frontdesk_proof.txt
+> Get-PnpDevice -Class Camera -PresentOnly >> frontdesk_proof.txt
+> Remove-Printer -Name "FRONTDESK_BILLS"
+
+Output:
+Name          : FRONTDESK_BILLS
+DriverName    : Microsoft Print To PDF
+PortName      : PORTPROMPT:
+PrinterStatus : Normal
+
+Name
+----
+FRONTDESK_BILLS
+
+Status     Class           FriendlyName                   InstanceId
+------     -----           ------------                   ----------
+OK         Camera          Integrated Camera              USB\VID_...
+
+====================================================================
