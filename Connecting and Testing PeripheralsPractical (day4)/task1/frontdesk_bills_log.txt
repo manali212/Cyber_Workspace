@@ -1,0 +1,40 @@
+**********************
+Windows PowerShell transcript start
+Start time: 20261211223015
+Username: LAPTOP-UFQ6G5K7\Manali
+RunAs User: LAPTOP-UFQ6G5K7\Manali
+Configuration Name: 
+Machine: LAPTOP-UFQ6G5K7 (Microsoft Windows NT 10.0.22631.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 6824
+PSVersion: 5.1.22621.6133
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22621.6133
+BuildVersion: 10.0.22621.6133
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Manali\Desktop\frontdesk_bills_log.txt
+PS C:\WINDOWS\system32> Add-Printer -Name "FRONTDESK_BILLS" -DriverName "Microsoft Print To PDF" -PortName "PORTPROMPT:"
+PS C:\WINDOWS\system32> Get-Printer -Name "FRONTDESK_BILLS" | Select-Object Name, DriverName, PortName
+
+Name            DriverName               PortName
+----            ----------               --------
+FRONTDESK_BILLS Microsoft Print To PDF PORTPROMPT:
+
+PS C:\WINDOWS\system32> (New-Object -ComObject WScript.Network).SetDefaultPrinter('FRONTDESK_BILLS')
+PS C:\WINDOWS\system32> Get-CimInstance Win32_Printer | Where-Object Name -eq "FRONTDESK_BILLS" | Select-Object Name, Default
+
+Name            Default
+----            -------
+FRONTDESK_BILLS    True
+
+PS C:\WINDOWS\system32> Test-Path "$env:USERPROFILE\Desktop\guest_bill_204.pdf"
+True
+PS C:\WINDOWS\system32> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261211223440
+**********************
