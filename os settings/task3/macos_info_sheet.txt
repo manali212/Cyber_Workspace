@@ -1,0 +1,76 @@
+Report Name  : macos_info_sheet.txt
+Operating System : Apple macOS
+Report Type  : Documentation Based
+Testing Status : DOCUMENTED, NOT TESTED
+
+================================================================================
+
+SYSTEM VERSION INFORMATION
+================================================================================
+
+Command: sw_vers
+
+ProductName    : macOS Sequoia [documented, not tested]
+ProductVersion : 15.1 [documented, not tested]
+BuildVersion   : 24B83 [documented, not tested]
+
+Command:
+system_profiler SPSoftwareDataType SPHardwareDataType
+
+System Software Overview:
+
+System Version          : macOS 15.1 (24B83)
+Kernel Version          : Darwin 24.1.0
+Boot Volume             : Macintosh HD
+Boot Mode               : Normal
+Computer Name           : MacBook Pro
+User Name               : REDACTED
+Secure Virtual Memory   : Enabled
+System Integrity Protection : Enabled
+Time Since Boot         : Not available
+
+Status: documented, not tested
+
+Hardware Overview:
+
+Manufacturer            : Apple Inc.
+Model Name              : MacBook Pro
+Model Identifier       : Mac15,3
+Model Number           : MR7J3LL/A
+Processor              : Apple M3
+Total Number of Cores  : 8
+Performance Cores      : 4
+Efficiency Cores       : 4
+Installed Memory       : 16 GB
+System Firmware        : 11881.41.5
+OS Loader Version      : 11881.41.5
+
+Status: documented, not tested
+
+System Integrity Protection : Enabled
+Secure Virtual Memory       : Enabled
+Activation Lock Status      : Not available
+Serial Number               : REDACTED
+User Name                   : REDACTED
+Hardware UUID               : REDACTED
+Provisioning UDID           : REDACTED
+
+Status: documented, not tested
+
+sw_vers
+Purpose: Displays macOS version and build details.
+
+system_profiler SPSoftwareDataType SPHardwareDataType
+Purpose: Displays software and hardware information.
+
+This report is prepared using Apple's macOS documentation.
+
+No physical Mac computer was available for testing.
+
+All system details are marked as documented, not tested.
+
+Serial Number and User Name have been replaced with REDACTED.
+
+No software was installed.
+
+No macOS installation was performed on non-Apple hardware or virtual machines.
