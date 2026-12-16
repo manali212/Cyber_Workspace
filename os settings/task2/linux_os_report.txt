@@ -1,0 +1,29 @@
+
+    echo "LINUX SYSTEM DETAILS REPORT"
+    echo "Cyber Cafe, Rajkot"
+    echo "================================"
+
+ 
+echo
+echo '$ cat /etc/os-release'
+cat /etc/os-release
+
+echo
+echo '$ uname -r'
+uname -r
+
+echo
+echo '$ lscpu'
+lscpu
+
+echo
+echo '$ free -h'
+free -h
+
+echo
+echo '$ lsblk'
+lsblk
+
+echo
+echo '$ ip -br addr'
+ip -br addr
