@@ -1,0 +1,39 @@
+1.
+A desktop computer has the following issues:
+•	The computer powers ON but there is no display.
+•	It restarts automatically after a few minutes.
+•	The internet is not working even though the Ethernet cable is connected.
+
+--->Possible Causes
+
+• No Display: Loose or faulty RAM sticks, a disconnected or damaged monitor cable (HDMI/DisplayPort/VGA), or a failing graphics card.
+• Automatic Restarts: CPU overheating (due to dust or a stopped fan), a failing power supply unit (PSU/SMPS), or corrupted system files.
+• No Ethernet Internet: A damaged LAN cable, missing or corrupted network adapter drivers, or a router/switch port issue.
+
+Step-by-Step Troubleshooting
+
+• Fix No Display: Turn off the PC and unplug the power cord. Open the side panel, remove the RAM sticks, gently clean the gold contacts with 
+  a rubber eraser, and press them firmly back into their slots until the clips click. Also, verify the monitor cable is plugged into the 
+  graphics card (if installed) rather than the motherboard.
+• Fix Automatic Restarts: With the side panel open, power on the PC briefly to verify the CPU cooling fan spins smoothly. 
+  Clear heavy dust from the heatsink and vents using compressed air or a soft brush so the processor stays cool.
+• Fix Ethernet Connection: Once you get a display, open Device Manager, expand Network adapters, right-click your Ethernet controller,
+  and select Update driver (or Uninstall device and restart). Check if the small LED light next to the PC's Ethernet port blinks when plugged in;
+  if not, swap the cable.
+
+  2.
+Computer works but some USB ports are working some are not
+
+---->
+Possible Causes
+
+• Loose Internal Cable (Front Ports): If the front USB ports fail while the back ports work, the internal USB header cable connecting the front panel to the motherboard may be loose or unplugged.
+• Corrupted or Outdated USB Drivers: Specific USB host controllers in Windows may have glitched or missing drivers.
+• Power Saving Settings: Windows' "USB selective suspend" feature can automatically cut power to certain ports to save energy.
+• Physical Damage or Dust: Dust buildup, lint, or bent metal pins inside a specific port can block contact with the USB plug.
+
+Troubleshooting Steps
+
+• Reinstall USB Controllers: Open Device Manager, expand Universal Serial Bus controllers, right-click any USB Root Hub or Host Controller (especially any with a yellow warning icon), select Uninstall device, and restart your PC so Windows reinstalls them automatically.
+• Disable USB Selective Suspend: Go to Control Panel > Power Options > Change plan settings > Change advanced power settings, expand USB settings, and set USB selective suspend setting to Disabled.
+• Check Internal Motherboard Connections: Turn off the PC, unplug it, open the side panel, and firmly press the front-panel USB cable into its motherboard header.
