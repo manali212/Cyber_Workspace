@@ -1,0 +1,71 @@
+-->led_or_port-->Power
+   idle_state-->Solid Green
+  busy_state-->Solid Green
+
+-->led_or_port-->Internet / WAN
+   idle_state-->Solid Green
+   busy_state-->Fast Blinking Green
+
+-->led_or_port-->2.4GHz Wi-Fi
+   idle_state-->Solid Green
+    busy_state-->Blinking Green
+
+-->led_or_port-->5GHz Wi-Fi
+   idle_state-->Solid Green
+   busy_state-->Blinking Green
+
+-->led_or_port-->LAN 1
+   idle_state-->Off
+   busy_state-->Off
+
+-->led_or_port-->LAN 2
+   idle_state-->Solid Amber
+   busy_state-->Fast Blinking Amber
+
+-->led_or_port-->LAN 3
+   idle_state-->Off
+   busy_stateOff
+
+-->led_or_port-->LAN 4
+   idle_state-->Off
+   busy_state-->Off
+
+
+-->led_or_port-->WPS
+   idle_state-->Off
+   busy_state-->Off
+
+
+-->led_or_port-->USB
+   idle_state-->Off
+   busy_state-->Off
+
+
+-->led_or_port-->WAN Port (Back)
+   idle_state-->Solid Green
+   busy_state-->Fast Blinking Green
+
+  
+-->led_or_port-->LAN Port 1 (Back)
+   idle_state-->Off
+   busy_state-->Off
+
+-->led_or_port-->LAN Port 2 (Back)
+   idle_state-->Solid Green
+   busy_state-->Blinking Green
+
+-->led_or_port-->LAN Port 3 (Back)
+   idle_state-->Off
+   busy_state-->Off
+
+-->led_or_port-->LAN Port 4 (Back)
+   idle_state-->Off
+   busy_state-->Off
+
+-->led_or_port-->Power Port (Back)
+   idle_state-->Plugged In (No LED)
+   busy_state-->Plugged In (No LED)
+   
+-->led_or_port-->Reset Button (Back)
+   idle_state-->Recessed (No LED)
+   busy_state-->Recessed (No LED)
