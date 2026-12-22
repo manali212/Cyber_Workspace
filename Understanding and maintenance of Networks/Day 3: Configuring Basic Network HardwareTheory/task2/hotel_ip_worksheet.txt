@@ -1,0 +1,158 @@
+============================================================
+        HOTEL SABARMATI RESIDENCY - IT WORKSHEET
+             HOTSPOT IP & SUBNET CALCULATIONS
+============================================================
+
+[1. RAW IPCONFIG /ALL OUTPUT]
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-UFQ6G5K7
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet 3:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : VirtualBox Host-Only Ethernet Adapter
+   Physical Address. . . . . . . . . : 0A-00-27-00-00-0E
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::5850:b8d0:d41d:9f71%14(Preferred)
+   Autoconfiguration IPv4 Address. . : 169.254.107.33(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.0.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 722075687
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-31-91-80-C6-3C-18-A0-19-A4-C6
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 16-B5-CD-7C-C9-27
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 1A-B5-CD-7C-C9-27
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Ethernet adapter VMware Network Adapter VMnet1:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : VMware Virtual Ethernet Adapter for VMnet1
+   Physical Address. . . . . . . . . : 00-50-56-C0-00-01
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::9af5:b8a6:b571:393b%15(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.168.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 22 December 2026 14:39:33
+   Lease Expires . . . . . . . . . . : 22 December 2026 17:55:59
+   Default Gateway . . . . . . . . . :
+   DHCP Server . . . . . . . . . . . : 192.168.168.254
+   DHCPv6 IAID . . . . . . . . . . . : 788549718
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-31-91-80-C6-3C-18-A0-19-A4-C6
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter VMware Network Adapter VMnet8:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : VMware Virtual Ethernet Adapter for VMnet8
+   Physical Address. . . . . . . . . : 00-50-56-C0-00-08
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::2c6d:5ead:6040:2dd0%4(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.53.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 22 December 2026 14:39:33
+   Lease Expires . . . . . . . . . . : 22 December 2026 17:55:59
+   Default Gateway . . . . . . . . . :
+   DHCP Server . . . . . . . . . . . : 192.168.53.254
+   DHCPv6 IAID . . . . . . . . . . . : 805326934
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-31-91-80-C6-3C-18-A0-19-A4-C6
+   Primary WINS Server . . . . . . . : 192.168.53.2
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8852BE WiFi 6 802.11ax PCIe Adapter
+   Physical Address. . . . . . . . . : 14-B5-CD-7C-C9-27
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2409:40c1:29:7e2b:c153:bcb2:19a6:b03f(Preferred)
+   Temporary IPv6 Address. . . . . . : 2409:40c1:29:7e2b:34b5:25f2:d89b:40e7(Preferred)
+   Link-local IPv6 Address . . . . . : fe80::c919:d9e7:658:c950%23(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.172.91.2(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 22 December 2026 17:33:04
+   Lease Expires . . . . . . . . . . : 22 December 2026 18:33:02
+   Default Gateway . . . . . . . . . : fe80::c4c1:cfff:fed1:2176%23
+                                       10.172.91.199
+   DHCP Server . . . . . . . . . . . : 10.172.91.199
+   DHCPv6 IAID . . . . . . . . . . . : 169129421
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-31-91-80-C6-3C-18-A0-19-A4-C6
+   DNS Servers . . . . . . . . . . . : 10.172.91.199
+                                       2409:40c1:29:7e2b::36
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+
+[2. EXTRACTED VALUES (WIRELESS LAN ADAPTER WI-FI)]
+   IPv4 Address . . . : 10.172.91.2
+   Subnet Mask  . . . : 255.255.255.0
+   Default Gateway  . : 10.172.91.199
+
+
+[3. LINE-BY-LINE SUBNET WORKINGS]
+
+   A. Subnet Mask & Prefix Length (CIDR):
+      - Decimal Mask  : 255.255.255.0
+      - Binary Mask   : 11111111.11111111.11111111.00000000
+      - Count of 1s   : 8 + 8 + 8 + 0 = 24 network bits
+      - Prefix Length : /24
+
+   B. Network Address (Bitwise AND of IPv4 Address & Subnet Mask):
+      - IPv4 Address  : 10       . 172      . 91       . 2
+      - Binary IP     : 00001010 . 10101100 . 01011011 . 00000010
+      - Binary Mask   : 11111111 . 11111111 . 11111111 . 00000000
+      - AND Result    : 00001010 . 10101100 . 01011011 . 00000000
+      - Network Address = 10.172.91.0
+
+   C. Broadcast Address (Set all 8 host bits in the 4th octet to 1):
+      - Network Binary: 00001010 . 10101100 . 01011011 . 00000000
+      - Broadcast Bin : 00001010 . 10101100 . 01011011 . 11111111
+      - 4th Octet Dec : 11111111 (binary) = 255 (decimal)
+      - Broadcast Address = 10.172.91.255
+
+   D. Number of Usable Hosts:
+      - Total IPv4 bits = 32
+      - Network bits    = 24
+      - Host bits       = 32 - 24 = 8 bits
+      - Formula         = 2^(host bits) - 2 (subtracting network & broadcast)
+      - Calculation     = 2^8 - 2 = 256 - 2 = 254 usable hosts
+
+   E. First & Last Usable Host Addresses:
+      - First Usable Address = Network Address + 1   = 10.172.91.0 + 1   = 10.172.91.1
+      - Last Usable Address  = Broadcast Address - 1 = 10.172.91.255 - 1 = 10.172.91.254
+
+
+[4. FINAL SUMMARY]
+   - Network Address        : 10.172.91.0
+   - Broadcast Address      : 10.172.91.255
+   - Subnet Mask            : 255.255.255.0
+   - Prefix Length          : /24
+   - Number of Usable Hosts : 254
+   - First Usable Address   : 10.172.91.1
+   - Last Usable Address    : 10.172.91.254
+
+============================================================
