@@ -1,0 +1,45 @@
+Laptop Wi-Fi IPv4 Address-->192.168.29.145
+Default Gateway-->192.168.29.1
+MAC Address-->9c-d4-a6-32-e2-3e
+
+Interface: 192.168.53.1 --- 0x4
+  Internet Address      Physical Address      Type
+  192.168.53.254        00-50-56-e4-8f-b6     dynamic   
+  192.168.53.255        ff-ff-ff-ff-ff-ff     static    
+  224.0.0.22            01-00-5e-00-00-16     static    
+  224.0.0.251           01-00-5e-00-00-fb     static    
+  224.0.0.252           01-00-5e-00-00-fc     static    
+  239.255.255.250       01-00-5e-7f-ff-fa     static    
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static    
+
+Interface: 169.254.107.33 --- 0xe
+  Internet Address      Physical Address      Type
+  169.254.255.255       ff-ff-ff-ff-ff-ff     static    
+  224.0.0.22            01-00-5e-00-00-16     static    
+  224.0.0.251           01-00-5e-00-00-fb     static    
+  224.0.0.252           01-00-5e-00-00-fc     static    
+  239.255.255.250       01-00-5e-7f-ff-fa     static    
+
+Interface: 192.168.168.1 --- 0xf
+  Internet Address      Physical Address      Type
+  192.168.168.254       00-50-56-e9-e8-37     dynamic   
+  192.168.168.255       ff-ff-ff-ff-ff-ff     static    
+  224.0.0.22            01-00-5e-00-00-16     static    
+  224.0.0.251           01-00-5e-00-00-fb     static    
+  224.0.0.252           01-00-5e-00-00-fc     static    
+  239.255.255.250       01-00-5e-7f-ff-fa     static    
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static    
+
+Interface: 192.168.29.145 --- 0x17
+  Internet Address      Physical Address      Type
+  192.168.29.1          9c-d4-a6-32-e2-3e     dynamic   <-- Default Gateway (Router)
+  192.168.29.80         2c-db-07-94-6e-ed     dynamic   
+  192.168.29.126        48-45-e6-4b-b1-a5     dynamic   
+  192.168.29.217        a8-59-5f-6e-41-0f     dynamic   
+  192.168.29.224        ec-3a-56-6b-0f-3c     dynamic   
+  192.168.29.255        ff-ff-ff-ff-ff-ff     static    
+  224.0.0.22            01-00-5e-00-00-16     static    
+  224.0.0.251           01-00-5e-00-00-fb     static    
+  224.0.0.252           01-00-5e-00-00-fc     static    
+  239.255.255.250       01-00-5e-7f-ff-fa     static    
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static    
