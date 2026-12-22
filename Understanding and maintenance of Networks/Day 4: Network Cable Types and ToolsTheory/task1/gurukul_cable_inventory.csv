@@ -1,0 +1,5 @@
+cable_type,category_or_marking,shielded,connector,joins_what_to_what,tool_to_re-terminate
+Fiber Optic Drop Cable,Single-mode OS2 G.657.A1 FTTH Drop Cable,No (Dielectric/FRP),SC/APC (Green),Outdoor Junction Box to Home ONT/Router,Fusion Splicer and Fiber Cleaver
+Twisted Pair Ethernet Patch Cable,Cat5e UTP 24AWG 4-Pair,No (UTP),RJ45 (8P8C),ONT to Wi-Fi Router WAN Port,RJ45 Crimping Tool and Wire Stripper
+Twisted Pair Ethernet LAN Cable,Cat6 UTP 23AWG Gigabit Ethernet,No (UTP),RJ45 (8P8C),Wi-Fi Router LAN Port to Desktop PC/Laptop,RJ45 Crimping Tool and Punch-Down Tool
+Coaxial Cable,RG6 75-Ohm Coaxial Shielded,Yes (Foil + Braid),F-Type Male Connector,Wall/Dish Splitter to TV Set-Top Box,Coaxial Compression Tool and Rotary Stripper
