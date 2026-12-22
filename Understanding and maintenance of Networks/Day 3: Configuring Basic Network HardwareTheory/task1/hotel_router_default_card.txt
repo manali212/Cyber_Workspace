@@ -1,0 +1,19 @@
+============================================================
+        HOTEL SABARMATI RESIDENCY - FRONT DESK
+              ROUTER DEFAULT-SETUP CARD
+============================================================
+
+[NETWORK & DHCP CONFIGURATION]
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Lease Obtained. . . . . . . . . . : 22 December 2026 15:10:15
+   Lease Expires . . . . . . . . . . : 23 December 2026 06:11:37
+   Default Gateway . . . . . . . . . : fe80::9ed4:a6ff:fe32:e23e%23
+                                       192.168.29.1
+   DHCP Server . . . . . . . . . . . : 192.168.29.1
+
+[ROUTER ADMIN ACCESS]
+   Admin Portal URL  : http://192.168.29.1
+   Screenshot File   : router_login_page.png
+   Status            : Verified (No settings modified)
+
+============================================================
