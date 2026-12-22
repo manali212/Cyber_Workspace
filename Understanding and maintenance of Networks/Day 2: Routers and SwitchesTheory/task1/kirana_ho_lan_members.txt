@@ -1,0 +1,63 @@
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet 3:
+
+   Connection-specific DNS Suffix  . : 
+   Link-local IPv6 Address . . . . . : fe80::5850:b8d0:d41d:9f71%14
+   Autoconfiguration IPv4 Address. . : 169.254.107.33
+   Subnet Mask . . . . . . . . . . . : 255.255.0.0
+   Default Gateway . . . . . . . . . : 
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+
+Ethernet adapter VMware Network Adapter VMnet1:
+
+   Connection-specific DNS Suffix  . : 
+   Link-local IPv6 Address . . . . . : fe80::9af5:b8a6:b571:393b%15
+   IPv4 Address. . . . . . . . . . . : 192.168.168.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 
+
+Ethernet adapter VMware Network Adapter VMnet8:
+
+   Connection-specific DNS Suffix  . : 
+   Link-local IPv6 Address . . . . . : fe80::2c6d:5ead:6040:2dd0%4
+   IPv4 Address. . . . . . . . . . . : 192.168.53.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : 
+   IPv6 Address. . . . . . . . . . . : 2405:201:202a:a048:e27a:9e8d:a0ee:ca88
+   Temporary IPv6 Address. . . . . . : 2405:201:202a:a048:5c41:86b2:27cd:5261
+   Link-local IPv6 Address . . . . . : fe80::c919:d9e7:658:c950%23
+   IPv4 Address. . . . . . . . . . . : 192.168.29.145
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : fe80::9ed4:a6ff:fe32:e23e%23
+                                       192.168.29.1
+
+
+PATEL KIRANA MART - HEAD OFFICE DESK
+ ====================================
+ 1. Laptop:
+    IP Address      : 192.168.29.145
+    Subnet Mask     : 255.255.255.0
+    Default Gateway : 192.168.29.1
+
+ 2. Mobile Phone:
+    IP Address      : 192.168.29.210
+    Prefix Length   : /24 ^(255.255.255.0^)
+    Default Gateway : 192.168.29.1
+
+ Proof: Both devices have the identical Default Gateway ^(192.168.29.1^) and sit on the same LAN.
