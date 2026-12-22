@@ -1,0 +1,11 @@
+ARP Table Hardware Address: 9c-d4-a6-32-e2-3e  |  
+
+Hardware address from physical router sticker:-->Router AP BSSID (Sticker/Device MAC): 9c:d4:a6:32:e2:3f 
+
+Verification Result:
+INCOMPLETE – Router MAC address could not be
+independently verified against a physical label.
+
+Note:
+No router label photograph was submitted because
+a physical router sticker was unavailable.
