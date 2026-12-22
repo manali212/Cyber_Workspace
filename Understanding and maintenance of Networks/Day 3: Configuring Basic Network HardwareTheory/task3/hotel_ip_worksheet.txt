@@ -1,0 +1,22 @@
+Hotel Network IP Worksheet
+========================================
+Adapter Name          : Wireless LAN adapter Wi-Fi
+Current IPv4 Address  : 10.172.91.2
+Subnet Mask           : 255.255.255.0
+Prefix Length (CIDR)  : /24
+Default Gateway       : 10.172.91.199
+DNS Server            : 10.172.91.199
+
+Subnet Calculations
+========================================
+Network Address       : 10.172.91.0
+First Usable Host IP  : 10.172.91.1
+Last Usable Host IP   : 10.172.91.254
+Usable Host Range     : 10.172.91.1 - 10.172.91.254
+Broadcast Address     : 10.172.91.255
+Total Usable Hosts    : 254
+
+Static IP Selection
+========================================
+Chosen Static IP      : 10.172.91.250
+Status                : Inside usable range (10.172.91.1 - 10.172.91.254)
