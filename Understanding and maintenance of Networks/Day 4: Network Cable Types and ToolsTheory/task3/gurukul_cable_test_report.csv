@@ -1,0 +1,7 @@
+check_item,status,what_was_seen
+Jacket Damage,Pass,Outer PVC jacket is clean and smooth with no cuts or kinks or exposed inner wires
+Plug Clip Intact,Pass,Both RJ45 locking clips (End A and End B) are unbroken and click firmly when pressed
+Wires Reaching the Plug End,Pass,All 8 copper wires reach the very front tip of both clear RJ45 plugs and touch the gold pins
+Measured Length vs Printed Length,Pass,Measured length is 1.5 meters (approx. 5 ft) and matches the cable jacket length markings
+Pinout Equal on Both Ends,Pass,Verified from gurukul_pinout_record.csv that End A and End B follow identical T568B wire order
+Overall Verdict,Pass,Cable passed all physical and pinout inspections and is ready for deployment at Gurukul Coaching Institute
