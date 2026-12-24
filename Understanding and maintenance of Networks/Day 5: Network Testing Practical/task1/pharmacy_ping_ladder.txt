@@ -1,0 +1,63 @@
+
+> ping -n 4 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+> ping -n 4 192.168.29.145
+
+Pinging 192.168.29.145 with 32 bytes of data:
+Reply from 192.168.29.145: bytes=32 time<1ms TTL=128
+Reply from 192.168.29.145: bytes=32 time<1ms TTL=128
+Reply from 192.168.29.145: bytes=32 time<1ms TTL=128
+Reply from 192.168.29.145: bytes=32 time<1ms TTL=128
+
+Ping statistics for 192.168.29.145:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+> ping -n 4 192.168.29.1
+
+Pinging 192.168.29.1 with 32 bytes of data:
+Reply from 192.168.29.1: bytes=32 time=128ms TTL=64
+Reply from 192.168.29.1: bytes=32 time=4ms TTL=64
+Reply from 192.168.29.1: bytes=32 time=4ms TTL=64
+Reply from 192.168.29.1: bytes=32 time=22ms TTL=64
+
+Ping statistics for 192.168.29.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 4ms, Maximum = 128ms, Average = 39ms
+
+> ping -n 4 example.com
+
+Pinging example.com [2606:4700:8d75:72db:f2d7:5a:ef6b:ff98] with 32 bytes of data:
+Reply from 2606:4700:8d75:72db:f2d7:5a:ef6b:ff98: time=25ms 
+Reply from 2606:4700:8d75:72db:f2d7:5a:ef6b:ff98: time=24ms 
+Reply from 2606:4700:8d75:72db:f2d7:5a:ef6b:ff98: time=24ms 
+Reply from 2606:4700:8d75:72db:f2d7:5a:ef6b:ff98: time=23ms 
+
+Ping statistics for 2606:4700:8d75:72db:f2d7:5a:ef6b:ff98:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 23ms, Maximum = 25ms, Average = 24ms
+
+> ping -n 4 192.0.2.1
+
+Pinging 192.0.2.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.0.2.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
