@@ -1,0 +1,41 @@
+=== PART 1: MOBILE DATA OFF ===
+
+> ping -n 4 10.172.91.199
+
+Pinging 10.172.91.199 with 32 bytes of data:
+Reply from 10.172.91.199: bytes=32 time=23ms TTL=64
+Reply from 10.172.91.199: bytes=32 time=5ms TTL=64
+Reply from 10.172.91.199: bytes=32 time=30ms TTL=64
+Reply from 10.172.91.199: bytes=32 time=7ms TTL=64
+
+Ping statistics for 10.172.91.199:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 30ms, Average = 16ms
+
+
+> ping -n 4 example.com
+Ping request could not find host example.com. Please check the name and try again.
+
+
+> nslookup example.com
+Server:  UnKnown
+Address:  10.172.91.199
+
+
+
+=== PART 2: MOBILE DATA ON ===
+
+> ping -n 4 example.com
+
+Pinging example.com [104.20.23.154] with 32 bytes of data:
+Reply from 104.20.23.154: bytes=32 time=178ms TTL=54
+Reply from 104.20.23.154: bytes=32 time=189ms TTL=54
+Reply from 104.20.23.154: bytes=32 time=119ms TTL=54
+Reply from 104.20.23.154: bytes=32 time=126ms TTL=54
+
+Ping statistics for 104.20.23.154:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 119ms, Maximum = 189ms, Average = 153ms
+
