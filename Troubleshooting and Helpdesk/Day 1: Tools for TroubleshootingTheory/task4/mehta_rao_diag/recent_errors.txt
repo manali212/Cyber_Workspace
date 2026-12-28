@@ -1,0 +1,88 @@
+﻿PS> Get-WinEvent -FilterHashtable @{LogName='System';Level=1,2;StartTime=(Get-Date).AddDays(-7)} -MaxEvents 20
+
+
+   ProviderName: Service Control Manager
+
+TimeCreated                      Id LevelDisplayName Message                                                           
+-----------                      -- ---------------- -------                                                           
+26-12-2026 15:00:28            7031 Error            The Universal Device Client Service service terminated unexpect...
+
+
+   ProviderName: Microsoft-Windows-NDIS
+
+TimeCreated                      Id LevelDisplayName Message                                                           
+-----------                      -- ---------------- -------                                                           
+26-12-2026 14:53:20           10317 Error            Miniport Microsoft Wi-Fi Direct Virtual Adapter #2, {cef59a6a-c...
+
+
+   ProviderName: Microsoft-Windows-BitLocker-Driver
+
+TimeCreated                      Id LevelDisplayName Message                                                           
+-----------                      -- ---------------- -------                                                           
+26-12-2026 14:53:19           24641 Error            An unexpected error was encountered attempting to retrieve the ...
+26-12-2026 14:53:19           24641 Error            An unexpected error was encountered attempting to retrieve the ...
+
+
+   ProviderName: Microsoft-Windows-NDIS
+
+TimeCreated                      Id LevelDisplayName Message                                                           
+-----------                      -- ---------------- -------                                                           
+25-12-2026 19:21:05           10317 Error            Miniport Microsoft Wi-Fi Direct Virtual Adapter #2, {cef59a6a-c...
+
+
+   ProviderName: Microsoft-Windows-BitLocker-Driver
+
+TimeCreated                      Id LevelDisplayName Message                                                           
+-----------                      -- ---------------- -------                                                           
+25-12-2026 19:21:04           24641 Error            An unexpected error was encountered attempting to retrieve the ...
+25-12-2026 19:21:04           24641 Error            An unexpected error was encountered attempting to retrieve the ...
+
+
+   ProviderName: Microsoft-Windows-DistributedCOM
+
+TimeCreated                      Id LevelDisplayName Message                                                           
+-----------                      -- ---------------- -------                                                           
+24-12-2026 16:08:53           10010 Error            The server {995C996E-D918-4A8C-A302-45719A6F4EA7} did not regis...
+24-12-2026 15:30:21           10010 Error            The server {69B7FE84-6361-4423-B948-1D64820B1E96} did not regis...
+24-12-2026 15:29:09           10010 Error            The server {021E4F06-9DCC-49AD-88CF-ECC2DA314C8A} did not regis...
+24-12-2026 15:29:08           10010 Error            The server {A7451292-7906-414C-BB7B-DFD32C749E5C} did not regis...
+24-12-2026 15:11:32           10010 Error            The server {69B7FE84-6361-4423-B948-1D64820B1E96} did not regis...
+24-12-2026 15:11:32           10010 Error            The server {D4872B74-3AFC-47CD-B8A2-9E4F998539BC} did not regis...
+
+
+   ProviderName: Microsoft-Windows-NDIS
+
+TimeCreated                      Id LevelDisplayName Message                                                           
+-----------                      -- ---------------- -------                                                           
+24-12-2026 12:39:25           10317 Error            Miniport Microsoft Wi-Fi Direct Virtual Adapter #2, {cef59a6a-c...
+
+
+   ProviderName: Microsoft-Windows-BitLocker-Driver
+
+TimeCreated                      Id LevelDisplayName Message                                                           
+-----------                      -- ---------------- -------                                                           
+24-12-2026 12:39:24           24641 Error            An unexpected error was encountered attempting to retrieve the ...
+24-12-2026 12:39:24           24641 Error            An unexpected error was encountered attempting to retrieve the ...
+
+
+   ProviderName: Microsoft-Windows-NDIS
+
+TimeCreated                      Id LevelDisplayName Message                                                           
+-----------                      -- ---------------- -------                                                           
+23-12-2026 21:19:21           10317 Error            Miniport Microsoft Wi-Fi Direct Virtual Adapter #2, {cef59a6a-c...
+
+
+   ProviderName: Microsoft-Windows-BitLocker-Driver
+
+TimeCreated                      Id LevelDisplayName Message                                                           
+-----------                      -- ---------------- -------                                                           
+23-12-2026 21:19:20           24641 Error            An unexpected error was encountered attempting to retrieve the ...
+23-12-2026 21:19:20           24641 Error            An unexpected error was encountered attempting to retrieve the ...
+
+
+   ProviderName: NetBT
+
+TimeCreated                      Id LevelDisplayName Message                                                           
+-----------                      -- ---------------- -------                                                           
+22-12-2026 21:06:34            4307 Error            Initialization failed because the transport refused to open ini...
+
