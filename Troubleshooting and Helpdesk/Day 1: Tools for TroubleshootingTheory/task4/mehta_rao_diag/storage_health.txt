@@ -1,0 +1,8 @@
+﻿
+
+FriendlyName      : xxxxxxxxxx
+MediaType         : SSD
+HealthStatus      : Healthy
+OperationalStatus : OK
+
+
