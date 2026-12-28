@@ -1,0 +1,17 @@
+FILES IN FOLDER:
+- baseline_systeminfo.txt (Produced by: Windows systeminfo command)
+- baseline_dxdiag.txt (Produced by: DirectX Diagnostic Tool - dxdiag)
+- baseline_msinfo.txt (Produced by: System Information - msinfo32)
+- storage_health.txt (Produced by: Windows PowerShell - Get-PhysicalDisk)
+- battery_report.html (Produced by: Windows powercfg /batteryreport)
+- recent_errors.txt (Produced by: Windows PowerShell - Get-WinEvent)
+- reliability_monitor.png (Produced by: Windows Reliability Monitor screenshot)
+- diagnostic_index.txt (Produced by: Notepad / Manual summary)
+
+DIAGNOSTIC SUMMARY:
+CPU: OK - "Processor: xxxxxx"
+RAM: OK - "Memory: 8192MB RAM"
+Storage: OK - "HealthStatus : Healthy"
+Display: OK - "Display Tab 1: No problems found."
+Events: CHECK - "Event Name: APPCRASH (P1: UDClientService.exe)"
+PSU voltage: LAB ONLY - multimeter, not tested at home
